@@ -1,0 +1,20 @@
+// Day 1 - JavaScript Basics
+
+// 1. Variables
+const name = "Vinit";
+const age = 23;
+
+// 2. Simple function
+function greet(name) {
+  return `Hello, ${name}!`;
+}
+
+console.log(greet(name));
+
+// 3. Even or Odd
+function checkEvenOdd(number) {
+  return number % 2 === 0 ? "Even" : "Odd";
+}
+
+console.log(checkEvenOdd(10));
+console.log(checkEvenOdd(7));
